@@ -1,0 +1,41 @@
+const accessedAt = '2026-11-15';
+const source = (title,publisher,url,note) =>
+  ({title,publisher,url,note,accessedAt,rights:'external_link_only'});
+const loc = 'Библиотека Конгресса США';
+const sm = 'Smithsonian Institution';
+const moog = 'Архив Bob Moog Foundation';
+export const SOURCES = {
+  horn:source('Acoustical Recording',loc,'https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/','Механический тракт, полоса, позиция исполнителя и выбор репертуара.'),
+  formats:source('Guide to Vintage Audio Formats',loc,'https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/vintage-audio-formats-and-equiment-information/guide-to-vintage-audio-formats/','Размеры, примерная длительность и типы носителей.'),
+  timeline:source('Timeline of Recorded Sound',loc,'https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/','Электрическая запись Columbia и Victor в 1925 году, магнитная лента, LP.'),
+  radio:source('Celebrating a Century of Radio Broadcasting',loc,'https://www.loc.gov/static/portals/about/documents/gazette/43_Gazette_111320_web.pdf','С. 4 и 6: эфир KDKA и предшествующие передачи любителей.'),
+  nbc:source('The National Broadcasting Company at the Library of Congress',loc,'https://guides.loc.gov/nbc','Сетевое вещание, программы и архивы расписаний.'),
+  croon:source('Radio Dial, 30 October 1931',loc,'https://tile.loc.gov/storage-services/public/gdcmassbookdig/radiodia193100radi-1931-10-30/radiodia193100radi-1931-10-30.pdf','С. 5: свидетельство эпохи о певцах и микрофоне в радиопрессе.'),
+  guitar:source('The Invention of the Electric Guitar',sm,'https://invention.si.edu/invention-stories/invention-electric-guitar','Слышимость, ранние электрифицированные гитары, джаз, кантри, рок и обратное влияние спроса.'),
+  tape:source('Magnetic Tape Recorder of Broadcast Quality',loc,'https://tile.loc.gov/storage-services/master/mbrs/recording_preservation/manuals/REPORT--Magnetic%20Tape%20Recorder%20of%20Broadcast%20Quality%20%28Lindsay%2C%20Harold%3B%20Stolaroff%2C%20Myron%29%20%28Audio%20Engineering%2C%20Oct.%201948%29.pdf','Статья инженеров Ampex в Audio Engineering, 1948.'),
+  les:source('Les Paul: Inventing Modern Sound',loc,'https://blogs.loc.gov/loc/2019/12/les-paul-inventing-modern-sound/','История наложений и независимых партий Леса Пола и Мэри Форд.'),
+  echo:source('The diverting of musical technology by rock musicians: the example of double-tracking','Cambridge University Press','https://www.cambridge.org/core/journals/popular-music/article/abs/diverting-of-musical-technology-by-rock-musicians-the-example-of-doubletracking/101297FECB5A9C350EE83E65C8F87833','Разбор короткого ленточного эха в работах Сэма Филлипса.'),
+  moog:source('Historical 1965 R.A. Moog Co. Electronic Music Workshop',moog,'https://moogfoundation.org/mooghistory-unveiled-brian-kehew-explores-1965-r-a-moog-co-electronic-music-workshop/','Совместная работа Муга и Дойча, показ 1964 года и расширение набора модулей.'),
+  oscillator:source('Moog Oscillator',sm,'https://americanhistory.si.edu/collections/object/nmah_609220','Музейный модуль 1967 года и его выходы разных форм волн.'),
+  sequencer:source('Moog Music Catalog 1972',moog,'https://moogfoundation.org/wp-content/uploads/1972-Moog-Music-Catalog-1.pdf','Раздел 960 Sequential Controller: уровни, триггеры и периодический обход.'),
+  studio:source('The Performance Practice of Electroacoustic Music: The Studio di Fonologia years','Alvise Vidolin, выступление и исследование на хранении Библиотеки Конгресса','https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/89/77/2020718977/2020718977.pdf','Обсуждение склеек, синтеза и сочетания фонограммы с музыкантами.'),
+  dub:source('Sounding Riddims: King Tubby’s dub in the context of soundscape composition','Organised Sound · Cambridge University Press','https://www.cambridge.org/core/journals/organised-sound/article/abs/sounding-riddims-king-tubbys-dub-in-the-context-of-soundscape-composition/4152E55D8350A5BF4A9D9207EBB9E0ED','Исследование микширования и выразительной обработки у King Tubby.'),
+  flash:source('Hip-Hop and African American Innovation',sm,'https://invention.si.edu/invention-stories/hip-hop-and-african-american-innovation','Grandmaster Flash, quick mix, техника и практика сцены.'),
+  turntable:source('Technics Turntable, used by Grandmaster Flash',sm,'https://www.si.edu/object/nmah_1301251','Музейная атрибуция проигрывателя, модели и происхождения.'),
+  fairlight:source('Digital synthesiser by Fairlight Instruments','Powerhouse Museum','https://collection.powerhouse.com.au/object/66226','Релиз в 1979 году и описание сэмплирования.'),
+  roland:source('1980s — Roland 50th Anniversary','Roland','https://www.roland.com/us/roland-50th-anniversary/1980s/','История TR-808, программирование рисунков и жанровое распространение.'),
+  rolandspec:source('TR-808: Technical Specifications','Roland','https://support.roland.com/hc/en-us/articles/201963539-TR-808-Technical-Specifications','Регуляторы бочки и других голосов. Для года выпуска используем отдельную хронологию Roland.'),
+  midi:source('MIDI 1.0','MIDI Association','https://midi.org/midi-1-0','Публикация в 1983 году и назначение цифровых сообщений.'),
+  cubase:source('Company History','Steinberg','https://www.steinberg.net/company/?sid=0','Релизы Cubase, Cubase Audio, VST и программных инструментов.'),
+  pro:source('Release dates and versions for Pro Tools HD/TDM','Avid','https://kb.avid.com/pkb/articles/pt_BR/Knowledge/pt207687?popup=true&retURL=%2Fpkb%2Farticles%2Fpt_BR%2FKnowledge%2Fpt394531','Список выпусков, включая 1.0 в 1991 году.'),
+  cd:source('Linear Pulse Code Modulated Audio',loc,'https://wwws.loc.gov/preservation/digital/formats/fdd/fdd000011.shtml','Формат PCM, связь с Red Book, варианты использования.'),
+  cd82:source('Sony Compact Disc Press Kit, 1981',loc,'https://tile.loc.gov/storage-services/master/mbrs/recording_preservation/manuals/Sony%20Compact%20Disc%20Press%20Kit%20%281981%29.pdf','Первичный пресс-кит с демонстрацией и планом маркетинга.'),
+  mp3:source('30 Years of .mp3: Three Letters That Changed the World','Fraunhofer IIS','https://www.iis.fraunhofer.de/en/magazin/panorama/2025/30-years-of-mp3.html','История кодека, выбор расширения .mp3 в 1995 году.'),
+  trance:source('Listening Guide: Essential Early Trance','Roland','https://articles.roland.com/listening-guide-essential-early-trance/','JP-8000 и описания отдельных сцен и приёмов транса, взгляд производителя.'),
+  vst26:source('30 Years of VST','Steinberg','https://ocl-steinberg-live.steinberg.net/_storage/asset/997621/storage/master/Press%20Release%20-%202026-08-04%20-%20Instruments%20Anniversary%20-%20EN.pdf','Анонс 2026 года о переносе ранних программных инструментов на VST 3.'),
+  stream:source('Loudness normalization on Spotify','Spotify for Artists','https://support.spotify.com/au/artists/article/loudness-normalization/','Параметры и исключения нормализации на определённых клиентах сервиса.'),
+  aes:source('AESTD1008: Recommendations for Loudness of Internet Audio Streaming','Audio Engineering Society','https://aes.org/community/technical-council/technical-document-aestd1008/','Техническая рекомендация 2021 года: громкость, динамика, метаданные и пики.'),
+  detroit:source('Atkins, Juan','Detroit Historical Society','https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan','Влияния, местное радио, вечеринки и лейблы детройтской сцены.'),
+  warehouse:source('Chicago Landmark Name List · The Warehouse','Commission on Chicago Landmarks','https://chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/Chicago_Landmark_Name_List_2026.7.pdf','Пункт 392: период исторического значения клуба, 1977–1982.'),
+  ai:source('Jukebox: A Generative Model for Music','OpenAI Research','https://cdn.openai.com/papers/jukebox.pdf','Публикация 2020 года о генерации аудио и её ограничениях.')
+};

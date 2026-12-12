@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; media-src blob:; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="dark">
+<title>Эволюция звука</title>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="src/app.mjs"></script>
+</head>
+<body>
+<p style="margin:.6rem auto;max-width:70rem;padding:0 1rem" role="note">Офлайн-демонстрация · все звуки синтетические. Исторические источники открываются отдельно.</p>
+
+<a class="skip" href="#main">К содержанию</a>
+<div class="shell">
+  <aside id="sidebar" class="sidebar" aria-label="Навигация"></aside>
+  <div class="body">
+    <header class="topbar">
+      <div class="arrows">
+        <button class="iconbtn" id="back" data-action="back" aria-label="Назад" title="Назад"></button>
+        <button class="iconbtn" id="forward" data-action="forward" aria-label="Вперёд" title="Вперёд"></button>
+      </div>
+      <div id="crumb" class="crumb"></div>
+      <form id="search-form" role="search"><label class="searchbar">
+        <span id="search-icon"></span><input id="search" type="search" maxlength="120" placeholder="Найти эпоху, инструмент, эффект…" aria-label="Поиск по атласу"><kbd>Ctrl K</kbd>
+      </label></form>
+    </header>
+    <main id="main" tabindex="-1"><p class="loading">Загрузка атласа…</p></main>
+    <section class="player" id="player" aria-label="Плеер" hidden></section>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<input type="file" id="import-file" accept=".json,application/json" hidden>
+</body>
+</html>

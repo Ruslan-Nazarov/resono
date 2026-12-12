@@ -1,0 +1,27 @@
+const shapes = {
+  wave:'<path d="M2 12h2l2-5 3 10 3-14 3 17 3-12 2 4h2"/>',
+  home:'<path d="m3 10 9-7 9 7v10H3zm6 10v-7h6v7"/>',
+  timeline:'<path d="M5 4v16m0-14h13m-13 6h9m-9 6h13"/><circle cx="5" cy="6" r="2" fill="currentColor"/><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="5" cy="18" r="2" fill="currentColor"/>',
+  map:'<circle cx="5" cy="11" r="2.6"/><circle cx="17" cy="5" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="m7 10 8-4m-8 7 9 4m1-9 1 7"/>',
+  tools:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14m4-14v14m4-14v14M6 5v7m4-7v7m4-7v7m4-7v7"/>',
+  lab:'<path d="M8 3h8m-7 0v7l-5 8a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-8V3M7 14h10"/><path d="M9 17h.01m5 1h.01"/>',
+  bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2l-2 1v2m0 3h.01"/>',
+  search:'<circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/>',
+  left:'<path d="m14 6-6 6 6 6"/>',
+  right:'<path d="m10 6 6 6-6 6"/>',
+  arrow:'<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  diagonal:'<path d="M6 18 18 6M8 6h10v10"/>',
+  play:'<path d="m9 5 11 7-11 7z" fill="currentColor" stroke="none"/>',
+  pause:'<path d="M9 5v14m6-14v14" stroke-width="3"/>',
+  stop:'<rect x="7" y="7" width="10" height="10" rx="1" fill="currentColor"/>',
+  sound:'<path d="M4 10h4l4-4v12l-4-4H4zM16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/>',
+  loop:'<path d="M6 7h12l-3-3m3 3-3 3m4 1v3a3 3 0 0 1-3 3H6l3 3m-3-3 3-3m-4 1v-3a3 3 0 0 1 3-3"/>',
+  export:'<path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/>',
+  reset:'<path d="M4 10a8 8 0 1 1 1 7M4 5v5h5"/>',
+  menu:'<path d="M5 6h14M5 12h14M5 18h14"/>',
+  check:'<path d="m5 12 5 5L20 7"/>',
+  zoomin:'<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/>',
+  zoomout:'<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6"/>'
+};
+export const icon = (name,size=20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name]??shapes.wave}</svg>`;
